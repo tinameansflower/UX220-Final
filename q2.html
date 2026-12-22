@@ -2,13 +2,19 @@
 <html lang="en">
 
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
     <style>
+        #answer {
+            color: red;
+            line-height: 2;
+            font-family: "Dancing Script", cursive;
+        }
     </style>
 </head>
 
 <body>
-    <h1>The magic 8 ball</h1>
-    <input /><br />
+    <h1>The Magic 8 ball</h1>
+    <input placeholder="ask me anything" /><br />
     <x-magic />
     <script>
         class Magic8Ball extends HTMLElement{
