@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Github Page | Question 1</title>
+</head>
+<body>
+    <header>
+        <h1>Compare and Contrasting</h1>
+    </header>
+    <main>
+        <h2>http://localhost:3002/send/</h2>
+        <p>
+            The form localhost will not work on GitHub Pages because it refers to "localhost", in other words, the specific computer the browser is being run on, not a server on the internet. GitHub Pages hosts the files or stores them and serves them when people open your site; this does not run the server or port 3002, which you need in order for the files to be sent to the visitor's computer. However, localhost is local, meaning if the form data got sent, the request would fail since no server is running on port 3002.
+        </p>
+
+        <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+        <p>
+            This form will work on GitHub Pages because it is a public HTTPS URL rather than local, allowing it to reach any browser on the internet. GitHub Pages hosts files and serves the HTML, when a visitor comes, their browser can send the post directly to the public URL. The only requirement is that the app must be running to accept the request.
+        </p>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>
